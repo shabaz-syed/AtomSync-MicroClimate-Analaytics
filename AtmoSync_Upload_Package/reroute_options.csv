@@ -1,0 +1,10 @@
+shipment_id,route_id,destination,distance_km,transit_hours,transport_cost_inr,handling_cost_inr
+ATM001,R1,Chennai,350,8,18000,3000
+ATM001,R2,Hyderabad,570,12,24000,3500
+ATM001,R3,Kochi,550,14,26000,3500
+ATM002,R1,Hyderabad,570,12,16000,2500
+ATM002,R2,Chennai,350,8,22000,3000
+ATM002,R3,Kochi,550,14,25000,3500
+ATM003,R1,Kochi,550,14,20000,3500
+ATM003,R2,Chennai,350,8,26000,4000
+ATM003,R3,Hyderabad,570,12,28000,4000

@@ -1,0 +1,4 @@
+shipment_id,product,origin,current_destination,quantity_kg,purchase_cost_per_kg,dispatch_date
+ATM001,Avocado,Bengaluru,Chennai,1000,120,2026-12-01
+ATM002,Avocado,Bengaluru,Hyderabad,800,125,2026-12-01
+ATM003,Avocado,Bengaluru,Kochi,1200,118,2026-12-01

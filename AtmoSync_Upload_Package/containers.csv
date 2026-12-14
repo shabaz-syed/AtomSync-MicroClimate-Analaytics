@@ -1,0 +1,4 @@
+container_id,shipment_id,target_temp_c,target_humidity_pct
+CON001,ATM001,7,90
+CON002,ATM002,7,90
+CON003,ATM003,7,90
